@@ -1297,7 +1297,7 @@
         <rect x="617.0" y="190.0" width="8" height="8" rx="2.4" fill="#1d5c34" filter="url(#cf-cellGlow)">
           <animate attributeName="opacity" values="0.85;1;0.9" dur="3.5s" begin="0.07s" repeatCount="indefinite" />
         </rect>
-        <rect x="617.0" y="200.0" width="8" height="8" rx="2.4" fill="#142018" filter="url(#cf-cellGlow)">
+        <rect x="617.0" y="200.0" width="8" height="8" rx="2.4" fill="#1d5c34" filter="url(#cf-cellGlow)">
           <animate attributeName="opacity" values="0.85;1;0.9" dur="3.5s" begin="0.14s" repeatCount="indefinite" />
         </rect>
         <rect x="617.0" y="210.0" width="8" height="8" rx="2.4" fill="#142018" filter="url(#cf-cellGlow)">
@@ -1305,6 +1305,9 @@
         </rect>
         <rect x="627.0" y="150.0" width="8" height="8" rx="2.4" fill="#142018" filter="url(#cf-cellGlow)">
           <animate attributeName="opacity" values="0.85;1;0.9" dur="3.5s" begin="0.28s" repeatCount="indefinite" />
+        </rect>
+        <rect x="627.0" y="160.0" width="8" height="8" rx="2.4" fill="#1d5c34" filter="url(#cf-cellGlow)">
+          <animate attributeName="opacity" values="0.85;1;0.9" dur="3.5s" begin="0.35s" repeatCount="indefinite" />
         </rect>
         <g class="light-wave" opacity="0.65" filter="url(#cf-waveBlur)">
           <rect x="-280" y="150" width="360" height="68" fill="url(#cf-waveGrad)">
